@@ -1,6 +1,6 @@
 ![](https://wallettopuploans.co.za/wp-content/uploads/2024/09/apply-now-form.jpg)
 
-Want to [**apply for payday loan**](https://wallettopuploans.co.za/payday-loan-application/)?
+**Want to [**apply for payday loan**](https://wallettopuploans.co.za/payday-loan-application/)?**
 
 Payday loans are short-term and high interest. It is basically depends on the income of the individual. The loan is generally equal to the portion of the next paycheck.
 
