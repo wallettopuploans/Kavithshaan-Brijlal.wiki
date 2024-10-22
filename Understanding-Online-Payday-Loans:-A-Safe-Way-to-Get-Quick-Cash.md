@@ -32,5 +32,5 @@ Before applying for any loan, it's important to check the lender’s reviews, ma
 
 **Benefits of Choosing Safe Payday Loans**
 
-* Fair Terms: Safe payday loans offer clear and fair terms. You’ll know exactly how much you’ll have to repay, and there are no hidden fees.
-* Protection against Scams: Choosing a safe lender means you avoid fraudulent companies that try to take advantage of people who need money quickly.
+* **Fair Terms:** Safe payday loans offer clear and fair terms. You’ll know exactly how much you’ll have to repay, and there are no hidden fees.
+* **Protection against Scams:** Choosing a safe lender means you avoid fraudulent companies that try to take advantage of people who need money quickly.
